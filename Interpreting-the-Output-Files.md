@@ -56,7 +56,7 @@ The section output(sectionOutput.txt) shows each of the sections, who teaches th
     2301, jhockett, 21 students
 This shows that in period 1, kanderson is teaching 1001 to 39 students, mcampeau if teaching 2707 to 37 students, kdiamond is teaching 0842CE to 40 students etc.
 
-#Class List Output
+# Class List Output
 
 The class list output(classListOutput.txt) shows a more detailed view of the section output, and contains all the information that the other outputs contain. The class list output is organized by period and displays the course code and the teacher id like the section output, but instead of the number of students in that sections, it displays the id of each student.
 
