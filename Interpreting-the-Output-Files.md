@@ -1,5 +1,5 @@
 
-There will be 4 text files outputted by this program: studentOutput.txt, sectionOutput.txt, teacherOutput.txt and classListOutput.txt. Each file will have a header describing the data.
+There will be 4 text files outputted by Sciba, each will be named and stored in a directory of your choice. Each file will have a header describing the data.
 
 # Student Output
 
