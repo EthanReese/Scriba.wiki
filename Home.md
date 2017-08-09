@@ -1,1 +1,1 @@
-This is a THIS program for THAT camp
+This is THIS program for THAT camp
