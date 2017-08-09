@@ -1,4 +1,4 @@
-There are various CSV Files that are required as input to the algorithm. These files must be formatted very specifically such that the program can read in the data contained in them.
+Scriba takes in various CSV files to run the algorithm. These files must be formatted specifically such that the program can read in the data contained in them.
 
 # Student File
 
