@@ -1,1 +1,1 @@
-Welcome to the SchedulingApp wiki!
+This is a THIS program for THAT camp
