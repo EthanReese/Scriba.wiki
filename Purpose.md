@@ -10,4 +10,4 @@ Other options such as synergy require time-consuming manual work and are costly 
 
 > Judge orders state to fix Jefferson High scheduling issues 
 
-  Other issues include students being unable to take their required courses, classes that are overcrowded or 
+  Other issues include students being unable to take their required courses, classes that are overcrowded, and completely reshuffled schedules that leave students unsatisfied and educationally disadvantaged. Scriba aims to overcome past scheduling issues and effectively satisfy students, teachers, and the school overall.
