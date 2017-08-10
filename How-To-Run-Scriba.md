@@ -18,8 +18,9 @@ From there, you may individually save and name each of 4 separate outputs:
 2. An output of students sorted by student I.D.  
 3. An output of teachers sorted by I.D.  
 4. An output of classes sorted by period containing each student in the class  
-(For more, see "Interpreting the Output Files")
 
 ![](https://github.com/EthanReese/Scriba/blob/master/2017-08-09%20(2).png)
+
+(For more, see "Interpreting the Output Files")
 
 
