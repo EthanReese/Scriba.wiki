@@ -1,1 +1,1 @@
-This is THIS program for THAT camp
+Scriba is a scheduling program that takes inputs about what classes students request and creates a full set of schedules for those students based on those requests.
