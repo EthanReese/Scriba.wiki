@@ -4,7 +4,7 @@ After Scriba is launched, the following window will pop up:
 
 ![](https://github.com/EthanReese/Scriba/blob/master/2017-08-09.png)
 
-To enter the input files, click "Open File" and click the corresponding file.
+To enter the input files, click "Open File" and click the corresponding file.  
 (For more on the files, see "Formatting your CSV Files")
 
 ![](https://github.com/EthanReese/Scriba/blob/master/2017-08-09%20(5).png)
